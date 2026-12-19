@@ -52,6 +52,10 @@ proxy-groups:
       - "🇸🇬 新加坡节点"
       - "🛠️ 手动选择"
       - DIRECT
+      - "☁️ AWS亚马逊服务器节点"
+      - "🇭🇰 香港节点"
+      - "🇹🇼 台湾节点"
+      - "luo买的节点"
 
   - name: "🇷🇺Wildberries电商"
     type: select
@@ -66,12 +70,20 @@ proxy-groups:
       - "🇸🇬 新加坡节点"
       - "🇭🇰 香港节点"
       - "🇹🇼 台湾节点"
+      - "luo买的节点"
 
   - name: "🛒Amazon电商"
     type: select
     proxies:
       - DIRECT
       - "🚀 节点选择"
+      - "☁️ AWS亚马逊服务器节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇭🇰 香港节点"
+      - "🇹🇼 台湾节点"
+      - "luo买的节点"
 
   - name: "Takealot电商"
     type: select
@@ -99,6 +111,9 @@ proxy-groups:
       - "🇺🇸 美国节点"
       - "🛠️ 手动选择"
       - DIRECT
+      - "☁️ AWS亚马逊服务器节点"
+      - "🇹🇼 台湾节点"
+      - "luo买的节点"
 
   - name: "▶️YouTube"
     type: select
@@ -111,6 +126,9 @@ proxy-groups:
       - "🇺🇸 美国节点"
       - "🛠️ 手动选择"
       - DIRECT
+      - "☁️ AWS亚马逊服务器节点"
+      - "🇹🇼 台湾节点"
+      - "luo买的节点"
 
   - name: "🎵Spotify"
     type: select
@@ -123,6 +141,9 @@ proxy-groups:
       - "🇺🇸 美国节点"
       - "🛠️ 手动选择"
       - DIRECT
+      - "☁️ AWS亚马逊服务器节点"
+      - "🇹🇼 台湾节点"
+      - "luo买的节点"
 
   - name: "📺哔哩哔哩"
     type: select
