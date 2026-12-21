@@ -432,6 +432,7 @@ rule-providers:
 
 rules:
   # 个人指定域名优先于远程规则集。
+  - DOMAIN,api.kunrouai.com,DIRECT
   - DOMAIN,chanmpion.ccwu.cc,🚀 节点选择
   - DOMAIN-SUFFIX,jojocode.com,DIRECT
   - DOMAIN-SUFFIX,api-cn.hi-code.cc,DIRECT
