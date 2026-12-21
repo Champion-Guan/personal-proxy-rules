@@ -300,6 +300,7 @@ rule-providers:
       - DOMAIN-SUFFIX,ant.dev
       - DOMAIN-SUFFIX,antspace.dev
       - DOMAIN,servd-anthropic-website.b-cdn.net
+      - DOMAIN-SUFFIX,muse.ai
       - DOMAIN,challenges.cloudflare.com
       - DOMAIN,openai-api.arkoselabs.com
       - DOMAIN,client-api.arkoselabs.com
