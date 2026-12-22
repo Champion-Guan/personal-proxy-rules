@@ -73,8 +73,12 @@ HOST-SUFFIX,clau.de,🤖 AI平台
 HOST-SUFFIX,ant.dev,🤖 AI平台
 HOST-SUFFIX,antspace.dev,🤖 AI平台
 HOST,servd-anthropic-website.b-cdn.net,🤖 AI平台
-# Muse 网页及全部子域名。
+# Muse 网页、客户端及共享 API。
 HOST-SUFFIX,muse.ai,🤖 AI平台
+HOST,meta.graph.meta.com,🤖 AI平台
+HOST,hatch.metaaivm.com,🤖 AI平台
+HOST,hatch-api.meta.ai,🤖 AI平台
+HOST,graph.facebook.com,🤖 AI平台
 # 共享验证及配置依赖，避免被广告/隐私规则误拦截。
 HOST,challenges.cloudflare.com,🤖 AI平台
 HOST,openai-api.arkoselabs.com,🤖 AI平台

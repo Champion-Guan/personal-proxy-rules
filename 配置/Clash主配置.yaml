@@ -301,6 +301,10 @@ rule-providers:
       - DOMAIN-SUFFIX,antspace.dev
       - DOMAIN,servd-anthropic-website.b-cdn.net
       - DOMAIN-SUFFIX,muse.ai
+      - DOMAIN,meta.graph.meta.com
+      - DOMAIN,hatch.metaaivm.com
+      - DOMAIN,hatch-api.meta.ai
+      - DOMAIN,graph.facebook.com
       - DOMAIN,challenges.cloudflare.com
       - DOMAIN,openai-api.arkoselabs.com
       - DOMAIN,client-api.arkoselabs.com
