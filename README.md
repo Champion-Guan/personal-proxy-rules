@@ -36,7 +36,7 @@ Clash Party / SubStore 主配置地址：
 
 `https://raw.githubusercontent.com/Champion-Guan/personal-proxy-rules/main/%E9%85%8D%E7%BD%AE/Clash%E4%B8%BB%E9%85%8D%E7%BD%AE.yaml`
 
-Clash 策略组使用 `icon` 字段显示独立头像。更换图标时保留策略组名称，以免影响规则引用和已选节点。[图标来源与许可](图标/LICENSE-Oasisic.txt)
+Clash 和圈 X 分别使用 `icon` 和 `img-url` 显示同一套策略组头像，组名前缀保留小图标。前缀属于策略组名称，改动时需一并更新规则及组间引用，并检查客户端保存的选择。[图标来源与许可](图标/LICENSE-Oasisic.txt)
 
 官方配置每 6 小时检查一次。生成时会保留官方 DNS，但删除 `no-ipv6` 以允许 IPv6，并采用墨鱼官方的临时节点订阅。个人节点订阅地址不会写入本仓库。
 
@@ -72,11 +72,11 @@ python3 脚本/构建圈X配置.py 配置/圈X分流模板.conf 配置/圈X自�
 
 ## 当前分类
 
-GitHub：默认跟随「节点选择」，可独立切换直连、AWS 或地区节点。覆盖主站、API、Raw、仓库及 Release 下载、`github.io` Pages、`github.dev` 和 `ghcr.io`，不包含 Pages 自定义域名。
+💻 GitHub：默认跟随「节点选择」，可独立切换直连、AWS 或地区节点。覆盖主站、API、Raw、仓库及 Release 下载、`github.io` Pages、`github.dev` 和 `ghcr.io`，不包含 Pages 自定义域名。
 
-Takealot电商：覆盖 `takealot.com` 及其全部子域名，默认跟随节点选择，可切换直连、AWS、luo买的节点及地区组。未确认专属 IP 段；域名可识别的连接按域名分流，未知 IP 直连请求不保证归组，不将共享 CDN 或云服务网段整段划入电商。
+🛍️ Takealot电商：覆盖 `takealot.com` 及其全部子域名，默认跟随节点选择，可切换直连、AWS、「📦 luo买的节点」及地区组。未确认专属 IP 段；域名可识别的连接按域名分流，未知 IP 直连请求不保证归组，不将共享 CDN 或云服务网段整段划入电商。
 
-“luo买的节点”按节点名中的 `luo买的` 筛选（兼容英文字母大小写及中间空白），组内可手动切换节点；在“节点选择”中选择该分组即可使用。
+“📦 luo买的节点”按节点名中的 `luo买的` 筛选（兼容英文字母大小写及中间空白），组内可手动切换节点；在“节点选择”中选择该分组即可使用。
 
 ### AI平台规则维护与手机更新
 
@@ -92,13 +92,13 @@ AI 核心规则优先于广告、隐私与国内分流。不把整个 `google.co
 - 🤖 AI平台：OpenAI、ChatGPT、Codex、Claude、Gemini
 - ▶️YouTube
 - 🎵Spotify
-- 📺哔哩哔哩：🇹🇼 台湾节点、🇭🇰 香港节点或直连
+- 📺哔哩哔哩：📍 台湾节点、🇭🇰 香港节点或直连
 - Apple 服务：直连
 - 🛒Amazon电商，默认直连
 - 🇷🇺Wildberries电商：覆盖 `wildberries.ru`、`wbbasket.ru` 及其子域名，默认直连；可切换节点选择、自动选择、手动选择、AWS、美国、日本、新加坡、香港、台湾。
 - 🛡️ 广告拦截：`REJECT`，可切换为 `DIRECT` 关闭拦截
 - 🛟 漏网之鱼：🚀 节点选择
-- 节点：🇭🇰 香港、🇯🇵 日本、🇸🇬 新加坡、🇺🇸 美国、🇹🇼 台湾、☁️ AWS亚马逊服务器节点
+- 节点：🇭🇰 香港、🇯🇵 日本、🇸🇬 新加坡、🇺🇸 美国、📍 台湾、☁️ AWS亚马逊服务器节点
 - 国内域名和中国大陆 IP：通过 GeoSite/GeoIP 规则默认直连，不单独创建策略组。
 
 ## 规则源
