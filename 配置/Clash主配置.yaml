@@ -57,6 +57,21 @@ proxy-groups:
       - "🇹🇼 台湾节点"
       - "luo买的节点"
 
+  - name: "GitHub"
+    type: select
+    proxies:
+      - "🚀 节点选择"
+      - "♻️ 自动选择"
+      - "🛠️ 手动选择"
+      - "☁️ AWS亚马逊服务器节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇭🇰 香港节点"
+      - "🇹🇼 台湾节点"
+      - "luo买的节点"
+      - DIRECT
+
   - name: "🇷🇺Wildberries电商"
     type: select
     proxies:
@@ -229,6 +244,18 @@ proxy-groups:
     filter: "(?i)luo\\s*买的"
 
 rule-providers:
+  github:
+    type: inline
+    behavior: classical
+    format: yaml
+    payload:
+      - DOMAIN-SUFFIX,github.com
+      - DOMAIN-SUFFIX,githubusercontent.com
+      - DOMAIN-SUFFIX,githubassets.com
+      - DOMAIN-SUFFIX,github.io
+      - DOMAIN-SUFFIX,github.dev
+      - DOMAIN-SUFFIX,ghcr.io
+      - DOMAIN,github-cloud.s3.amazonaws.com
   ai_core:
     type: inline
     behavior: classical
@@ -450,6 +477,7 @@ rules:
   - RULE-SET,loya_private,DIRECT
   - RULE-SET,loya_reject,🛡️ 广告拦截
   - RULE-SET,privacy,🛡️ 广告拦截
+  - RULE-SET,github,GitHub
   - RULE-SET,telegram,✈️X电报
   - RULE-SET,twitter,✈️X电报
   - RULE-SET,openai,🤖 AI平台
