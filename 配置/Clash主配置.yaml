@@ -59,6 +59,7 @@ proxy-groups:
 
   - name: "GitHub"
     type: select
+    icon: "https://github.githubassets.com/images/modules/logos_page/GitHub-Mark.png"
     proxies:
       - "🚀 节点选择"
       - "♻️ 自动选择"
@@ -181,6 +182,13 @@ proxy-groups:
       - "♻️ 自动选择"
       - "🛠️ 手动选择"
       - DIRECT
+      - "☁️ AWS亚马逊服务器节点"
+      - "🇺🇸 美国节点"
+      - "🇯🇵 日本节点"
+      - "🇸🇬 新加坡节点"
+      - "🇭🇰 香港节点"
+      - "🇹🇼 台湾节点"
+      - "luo买的节点"
 
   # ---------- 地区节点 ----------
   - name: "☁️ AWS亚马逊服务器节点"
