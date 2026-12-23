@@ -10,6 +10,7 @@
 │   ├── Clash主配置.yaml
 │   ├── 圈X分流模板.conf
 │   └── 圈X自动配置.conf
+├── 图标/                        # Clash Party 策略组图标
 ├── 规则集/
 │   ├── Clash规则/               # AWS服务、Amazon电商、Wildberries电商、哔哩哔哩
 │   └── 圈X规则/                 # 上述服务及苹果服务
@@ -34,6 +35,8 @@
 Clash Party / SubStore 主配置地址：
 
 `https://raw.githubusercontent.com/Champion-Guan/personal-proxy-rules/main/%E9%85%8D%E7%BD%AE/Clash%E4%B8%BB%E9%85%8D%E7%BD%AE.yaml`
+
+Clash 策略组使用 `icon` 字段显示独立头像。更换图标时保留策略组名称，以免影响规则引用和已选节点。[图标来源与许可](图标/LICENSE-Oasisic.txt)
 
 官方配置每 6 小时检查一次。生成时会保留官方 DNS，但删除 `no-ipv6` 以允许 IPv6，并采用墨鱼官方的临时节点订阅。个人节点订阅地址不会写入本仓库。
 
