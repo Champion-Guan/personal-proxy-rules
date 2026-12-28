@@ -77,7 +77,7 @@ proxy-groups:
       - "📦 luo买的节点"
       - DIRECT
 
-  - name: "🇷🇺Wildberries电商"
+  - name: "🇷🇺 俄罗斯电商"
     type: select
     icon: "https://raw.githubusercontent.com/Champion-Guan/personal-proxy-rules/main/%E5%9B%BE%E6%A0%87/wildberries.png"
     proxies:
@@ -489,6 +489,20 @@ rule-providers:
     url: "https://raw.githubusercontent.com/Champion-Guan/personal-proxy-rules/main/%E8%A7%84%E5%88%99%E9%9B%86/Clash%E8%A7%84%E5%88%99/Wildberries%E7%94%B5%E5%95%86.yaml"
     path: ./规则缓存/Wildberries电商.yaml
     interval: 86400
+  ozon:
+    type: inline
+    behavior: classical
+    format: yaml
+    # Ozon 的 .ru 主站、卖家后台、API 和图片域名由顶级后缀规则覆盖。
+    payload:
+      - DOMAIN-SUFFIX,ozon.com
+      - DOMAIN-SUFFIX,ozonru.cn
+      - DOMAIN-SUFFIX,ozonusercontent.com
+      - DOMAIN-SUFFIX,ozon.by
+      - DOMAIN-SUFFIX,ozon.kz
+      - DOMAIN-SUFFIX,ozon.uz
+      - DOMAIN,seller.ozon.am
+      - DOMAIN,seller.ozon.kg
 
 rules:
   # 个人指定域名优先于远程规则集。
@@ -497,6 +511,8 @@ rules:
   - DOMAIN-SUFFIX,jojocode.com,DIRECT
   - DOMAIN-SUFFIX,api-cn.hi-code.cc,DIRECT
   - DOMAIN,www.hi-code.cc,🚀 节点选择
+  - DOMAIN-SUFFIX,ru,🇷🇺 俄罗斯电商
+  - RULE-SET,ozon,🇷🇺 俄罗斯电商
   # OpenAI/ChatGPT/Codex、Gemini、Claude Code 核心及登录依赖优先于广告和隐私规则。
   - RULE-SET,ai_core,🤖 AI平台
   - RULE-SET,takealot,🛍️ Takealot电商
@@ -519,7 +535,7 @@ rules:
   # AWS 控制台和云服务使用专用 AWS 节点，优先于 Amazon 电商后缀。
   - RULE-SET,aws_services,☁️ AWS亚马逊服务器节点
   - RULE-SET,amazon_shop,🛒Amazon电商
-  - RULE-SET,wildberries,🇷🇺Wildberries电商
+  - RULE-SET,wildberries,🇷🇺 俄罗斯电商
   # 国内域名和中国大陆 IP 默认直连。
   - GEOSITE,cn,DIRECT
   - GEOIP,CN,DIRECT,no-resolve
