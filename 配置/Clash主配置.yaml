@@ -220,7 +220,6 @@ proxy-groups:
     icon: "https://raw.githubusercontent.com/Champion-Guan/personal-proxy-rules/main/%E5%9B%BE%E6%A0%87/aws.png"
     include-all: true
     filter: "(?i)(AWS|亚马逊|Amazon)"
-    exclude-filter: "(?i)(香港|🇭🇰|Hong\\s*Kong|\\bHK\\b|ap-east-1)"
     url: "http://www.gstatic.com/generate_204"
     interval: 300
     tolerance: 50
