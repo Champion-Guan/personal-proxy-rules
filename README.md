@@ -9,13 +9,11 @@
 ├── 配置/
 │   ├── Clash主配置.yaml
 │   ├── 圈X分流模板.conf
-│   ├── 圈X自动配置.conf
-│   └── 小火箭分流.conf
+│   └── 圈X自动配置.conf
 ├── 图标/                        # Clash Party 策略组图标
 ├── 规则集/
 │   ├── Clash规则/               # AWS服务、Amazon电商、Wildberries电商、哔哩哔哩
-│   ├── 圈X规则/                 # 上述服务及苹果服务
-│   └── 小火箭规则/              # 与圈X规则同源的小火箭格式
+│   └── 圈X规则/                 # 上述服务及苹果服务
 ├── 脚本/
 │   ├── 构建圈X配置.py
 │   └── 构建圈X本地配置.sh
@@ -33,10 +31,6 @@
 圈 X 订阅地址：
 
 `https://raw.githubusercontent.com/Champion-Guan/personal-proxy-rules/main/%E9%85%8D%E7%BD%AE/%E5%9C%88X%E8%87%AA%E5%8A%A8%E9%85%8D%E7%BD%AE.conf`
-
-小火箭（Shadowrocket）配置地址（只含策略组与分流，节点由 SubStore 同步的小火箭订阅在首页导入；策略组、规则顺序与圈 X 一致，另在最前面加 Tailscale 远程规则，Spotify 去广告重写也在同一份配置的 Script/MITM 段）：
-
-`https://raw.githubusercontent.com/Champion-Guan/personal-proxy-rules/main/%E9%85%8D%E7%BD%AE/%E5%B0%8F%E7%81%AB%E7%AE%AD%E5%88%86%E6%B5%81.conf`
 
 Clash Party / SubStore 主配置地址：
 
