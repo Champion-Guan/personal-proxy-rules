@@ -1,0 +1,5 @@
+# 苹果服务（小火箭规则集，与圈X规则同源，策略由配置指定）
+DOMAIN-SUFFIX,apple.com
+DOMAIN-SUFFIX,icloud.com
+DOMAIN-SUFFIX,apple-cloudkit.com
+DOMAIN-SUFFIX,mzstatic.com
